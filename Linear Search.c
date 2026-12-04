@@ -21,7 +21,7 @@ int main ()
 			break;
 		}
 	}
-	if(found=0)
+	if(found==0)
 	{
 		printf("elements not found,");
 	}
